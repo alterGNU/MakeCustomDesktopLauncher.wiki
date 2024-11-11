@@ -1,4 +1,4 @@
 # Premiere page
 tata tete titi toto tutu
 
-[home](index.md)
+[home](https://github.com/alterGNU/MakeCustomDesktopLauncher/index.md)

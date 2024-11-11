@@ -1,3 +1,3 @@
 # MCDL : MakeCustomDesktopLauncher
 
-[Lien](prem.md)
+[Lien](https://github.com/alterGNU/MakeCustomDesktopLauncher/prem)
