@@ -2,4 +2,4 @@
 
 tata tete titi toto tutu
 
-[Back home](Home.md)
+[Back home](https://github.com/alterGNU/MakeCustomDesktopLauncher/wiki/home)
