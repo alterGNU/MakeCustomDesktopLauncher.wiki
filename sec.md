@@ -8,4 +8,4 @@ tata tete titi toto tutu
 tata tete titi toto tutu
 tata tete titi toto tutu
 
-[Back home](https://github.com/alterGNU/MakeCustomDesktopLauncher/wiki/home)
+[Back home](Home.md)
