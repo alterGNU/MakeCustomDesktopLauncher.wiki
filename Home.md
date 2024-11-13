@@ -1,4 +1,4 @@
 # MCDL : MakeCustomDesktopLauncher
 
 - [prem](prem.md)
-- [sec](sec)
+- [sec](sec.md)
